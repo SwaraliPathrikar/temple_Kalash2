@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Temple Solid Waste Management</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+  <div class="header-bar">
+    <img src="csmc logo.png" alt="CSMC logo" class="logo left" />
+    
+    <!-- Hamburger button for mobile only -->
+    <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Menu">☰</button>
+
+    <div class="header-container">
+      <h1 id="title">Chhatrapati Sambhajinagar Municipal Corporation</h1>
+      <h1 id="deptLine">Solid Waste Management Department</h1>
+      
+      <!-- Collapsible nav for small screens -->
+      <div class="nav-collapsible" id="navCollapsible">
+        <div class="nav-secondary">
+          <h3 id="templateHeader">🌿 Temple Solid Waste Management</h3>
+        </div>
+        <p id="subtitle">Sustainable handling of temple waste like flowers, leaves, and offerings</p>
+        <section class="lang-selector">
+          <div class="text-size-controls" aria-hidden="false">
+            <button id="increaseBtn" class="size-btn" aria-label="Increase text">A+</button>
+            <button id="decreaseBtn" class="size-btn" aria-label="Decrease text">A-</button>
+          </div>
+          <label>
+            <input type="radio" name="language" value="en" checked /> <span class="lang-label">English</span>
+          </label>
+          <label>
+            <input type="radio" name="language" value="mr" /> <span class="lang-label">मराठी</span>
+          </label>
+        </section>
+      </div>
+    </div>
+
+    <img src="ascdcl logo.png" alt="ASCDCL logo" class="logo right" />
+  </div>
+</header>
+
+
+  <main class="container">
+    <div class="info-card">
+      <h2 id="templeHeader">If you wish to have temple nirmalya collected from your location, please contact the concerned officer listed below</h2>
+      <div style="overflow-x:auto;">
+        <table class="info-table">
+          <tr>
+            <th id="lblSrNo">Sr. No</th>
+            <th id="lblDriverName">Driver Name</th>
+            <th id="lblDriverMobile">Driver Mobile No.</th>
+            <th id="lblVehicleType">Vehicle Type</th>
+            <th id="lblVehicleNumber">Vehicle Number</th>
+          </tr>
+          <tr>
+            <td id="srNo">1</td>
+            <td id="driverName">Shri. Shivahari Waghmare</td>
+            <td id="driverMobile">7499095590</td>
+            <td id="vehicleType">Tata-912 Tipper</td>
+            <td id="vehicleNumber">MH20 GC 7943</td>
+          </tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="schedule-card">
+      <h3 id="collectionScheduleTitle">Collection Schedule</h3>
+      <p id="collectionScheduleText">Waste is collected every Tuesday and Friday morning at 10 AM.</p>
+    </div>
+
+    <div class="awareness">
+      <h3 id="awarenessTitle">Eco Initiative</h3>
+      <p id="awarenessText">All collected temple waste is converted into compost promoting a clean and green environment 🌼.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner container">
+      <div class="footer-column">
+        <h3 id="visionTitle">Purpose</h3>
+        <p id="visionText">To create cleaner, greener temples and communities by transforming temple waste into useful organic products and spreading awareness about sustainable practices.</p>
+      </div>
+
+      <div class="footer-column">
+        <h3 id="footerAddressTitle">Address</h3>
+        <p id="footerAddressText">
+          Chhatrapati Sambhajinagar Municipal Corporation,
+          Main Building, Town Hall,
+          behind Head Post Office,
+          Chhatrapati Sambhaji Nagar, Maharashtra, India, 431001
+        </p>
+      </div>
+
+      <div class="footer-column">
+        <h3 id="footerConnectTitle">Connect</h3>
+        <div class="social-links">
+          <a id="fbLink" class="social-link" href="https://www.facebook.com/profile.php?id=61551631623144" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12.07A10 10 0 1 0 10.5 21.95V14.9h-2.3v-2.8h2.3V9.85c0-2.3 1.36-3.6 3.45-3.6.99 0 2.02.18 2.02.18v2.2h-1.14c-1.13 0-1.48.7-1.48 1.43v1.74h2.52l-.4 2.8h-2.12v7.05A10 10 0 0 0 22 12.07Z"/></svg>
+          </a>
+
+          <a id="ytLink" class="social-link" href="https://m.youtube.com/channel/UCfty7aRYvcL3evtdIVytYUg" target="_blank" rel="noopener" aria-label="YouTube">
+            <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2s-.2-1.6-.8-2.3c-.8-.9-1.7-.9-2.1-1C17.7 2.7 12 2.7 12 2.7s-5.7 0-8.6.2c-.4 0-1.3.1-2.1 1C.7 4.6.5 6.2.5 6.2S.2 8 .2 9.8v1.5c0 1.8.3 3.6.3 3.6s.2 1.6.8 2.3c.8.9 1.9.9 2.4 1 1.7.1 7.3.2 7.3.2s5.7 0 8.6-.2c.4 0 1.3-.1 2.1-1 .6-.7.8-2.3.8-2.3s.2-1.8.2-3.6V9.8c0-1.8-.2-3.6-.2-3.6zM9.8 15.1V8.6l6.2 3.2-6.2 3.3z"/></svg>
+          </a>
+
+          <a id="igLink" class="social-link" href="https://www.instagram.com/csmcmahapalika?igsh=MTQ0dXdrYjRoc2x6Ng==" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 6.2A4.8 4.8 0 1 0 16.8 13 4.8 4.8 0 0 0 12 8.2zm6-2.6a1.2 1.2 0 1 0 1.2 1.2A1.2 1.2 0 0 0 18 5.6z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const translations = {
+      en: {
+        title: "Chhatrapati Sambhajinagar Municipal Corporation",
+        deptLine: "Solid Waste Management Department",
+        subtitle: "Sustainable handling of temple waste like flowers, leaves, and offerings",
+        templateHeader: "🌿 Temple Solid Waste Management",
+        templeHeader: "If you wish to have temple nirmalya collected from your location, please contact the concerned officer listed below",
+        lblSrNo: "Sr. No",
+        lblDriverName: "Driver Name",
+        lblDriverMobile: "Driver Mobile No.",
+        lblVehicleType: "Vehicle Type",
+        lblVehicleNumber: "Vehicle Number",
+        srNo: "1",
+        driverName: "Shri. Shivahari Waghmare",
+        driverMobile: "7499095590",
+        vehicleType: "Tata-912 Tipper",
+        vehicleNumber: "MH20 GC 7943",
+        collectionScheduleTitle: "Collection Schedule",
+        collectionScheduleText: "Waste is collected every Tuesday and Friday morning at 10 AM.",
+        awarenessTitle: "Eco Initiative",
+        awarenessText: "All collected temple waste is converted into compost promoting a clean and green environment 🌼.",
+        visionTitle: "Purpose",
+        visionText: "Committed to a cleaner and sustainable Chhatrapati Sambhajinagar, our temple waste management initiative ensures proper collection, segregation, and eco-friendly disposal of temple offerings and other waste, promoting hygiene, environmental care, and responsible community practices",
+        footerAddressTitle: "Address",
+        footerAddressText: "Chhatrapati Sambhajinagar Municipal Corporation, Main Building, Town Hall, behind Head Post Office, Chhatrapati Sambhaji Nagar, Maharashtra, India, 431001",
+        footerConnectTitle: "Connect",
+        increaseBtn: "A+",
+        decreaseBtn: "A-"
+      },
+      mr: {
+        title: "छत्रपती संभाजीनगर महानगरपालिका",
+        deptLine: "घनकचरा व्यवस्थापन विभाग",
+        subtitle: "फुलं, पाने आणि नैवेद्य यांसारख्या मंदिर कचऱ्याचे शाश्वत व्यवस्थापन",
+        templateHeader: "🌿 मंदिर घनकचरा व्यवस्थापन",
+        templeHeader: "आपल्या मंदिरातील निर्माल्याचे संकलन करावयाचे असल्यास कृपया खाली दिलेल्या संबंधित अधिकाऱ्याशी संपर्क साधा.",
+        lblSrNo: "क्रमांक",
+        lblDriverName: "वाहकाचे नाव",
+        lblDriverMobile: "वाहकाचा मोबाईल क्रमांक",
+        lblVehicleType: "वाहनाचा प्रकार",
+        lblVehicleNumber: "वाहन क्रमांक",
+        srNo: "१",
+        driverName: "श्री. शिवहरी वाघमारे",
+        driverMobile: "७४९९०९५५९०",
+        vehicleType: "टाटा-९१२ टिपर",
+        vehicleNumber: "एमएच २० जीसी ७९४३",
+        collectionScheduleTitle: "संकलन वेळापत्रक",
+        collectionScheduleText: "कचरा दर मंगळवार आणि शुक्रवार सकाळी १० वाजता गोळा केला जातो.",
+        awarenessTitle: "पर्यावरण उपक्रम",
+        awarenessText: "सर्व गोळा केलेला मंदिर कचरा कंपोस्टमध्ये रूपांतरित केला जातो 🌼.",
+        visionTitle: "उद्देश",
+        visionText: "मंदिरातील कचरा रूपांतर करून स्वच्छ आणि हरित मंदिर व समुदाय तयार करणे आणि शाश्वत पद्धतींबद्दल जागरूकता वाढवणे.",
+        footerAddressTitle: "पत्ता",
+        footerAddressText: "छत्रपती संभाजीनगर महापालिका, मुख्य इमारत, टाउन हॉल , मुख्य पोस्ट ऑफिसच्या मागे, छत्रपती संभाजी नगर, महाराष्ट्र, भारत, ४३१००१",
+        footerConnectTitle: "संपर्क",
+        increaseBtn: "अ+",
+        decreaseBtn: "अ-"
+      }
+    };
+
+    // Language switcher
+    document.querySelectorAll('input[name="language"]').forEach(radio => {
+      radio.addEventListener("change", e => {
+        const lang = e.target.value;
+        const t = translations[lang];
+        for (const key in t) {
+          const el = document.getElementById(key);
+          if (el) el.textContent = t[key];
+        }
+        document.getElementById("increaseBtn").textContent = t.increaseBtn;
+        document.getElementById("decreaseBtn").textContent = t.decreaseBtn;
+      });
+    });
+
+    // Text size adjustment
+    const increaseBtn = document.getElementById("increaseBtn");
+    const decreaseBtn = document.getElementById("decreaseBtn");
+    let currentSize = 100; // percentage
+
+    increaseBtn.addEventListener("click", () => {
+      if (currentSize < 200) { 
+        currentSize += 10;
+        document.body.style.fontSize = currentSize + "%";
+      }
+    });
+
+    decreaseBtn.addEventListener("click", () => {
+      if (currentSize > 60) { 
+        currentSize -= 10;
+        document.body.style.fontSize = currentSize + "%";
+      }
+    });
+  </script>
+</body>
+</html>
